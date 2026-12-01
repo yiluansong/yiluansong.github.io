@@ -1,11 +1,12 @@
 ---
 title: Pymatuning Phytoplankton Community Composition
 author: Grant Ward
-description: Phytoplankton community composition anaylsis at Pymatuning Reservoir
-date: todqy
+description: Analysis of phytoplankton community composition in the Pymatuning Reservoir
+date: 2026-11-30
 keywords:
   - Phytoplankton
   - Freshwater ecology
+  - Cyanobacteria
   - Community dynamics
   - Bayesian modeling
 format:
@@ -17,9 +18,54 @@ format:
 
 - **Phytoplankton community composition shifted from green algae dominance toward greater cyanobacteria abundance, with changes in the dominant cyanobacteria genera.**
 - **Higher cyanobacteria relative abundance was associated with increased water temperature and specific conductance.**
-- **Environmental trend analysis and Bayesian modeling were used to investigate temporal changes in phytoplankton community composition and their potential environmental drivers.**
+- **Environmental trend analysis and Bayesian modeling aim to distinguish temporal changes in phytoplankton community composition and their potential environmental drivers.**
 
 ## Abstract
 
-Phytoplankton are fundamental components of freshwater ecosystems, contributing to primary production, nutrient cycling, and aquatic food web dynamics. Changes in environmental conditions can alter phytoplankton community composition, potentially favoring cyanobacteria and increasing the risk of harmful algal blooms. However, distinguishing underlying temporal trends from short-term environmental variability remains a challenge in understanding freshwater community dynamics. In this study, we investigated spatial and temporal changes in phytoplankton community composition across three sampling sites in the Pymatuning Reservoir, PA, from May to July 2026. We examined changes in the relative abundance of three major phytoplankton divisions and further explored changes in community composition within cyanobacteria. We observed a gradual increase in cyanobacteria relative abundance through the sampling period, accompanied by a shift in dominance from *Nostoc* to *Planktolyngbya*. Using redundancy analysis (RDA), we identified associations between phytoplankton community composition and environmental conditions, with greater cyanobacteria relative abundance associated with higher water temperature and specific conductance. To distinguish temporal trends from short-term environmental variability, we modeled environmental conditions using linear, quadratic, and spline regressions. We further developed a Bayesian Dirichlet regression model to investigate the contributions of temporal trends and environmental variability to changes in phytoplankton community composition. This study porvides insight into the environmental factors associated with phytoplankton community dynamics and establishes a foundation for understanding and monitoring cyanobacteria dynamics in freshwater ecosystems.
+Phytoplankton are fundamental components of freshwater ecosystems, contributing to primary production, nutrient cycling, and aquatic food web dynamics. Changes in environmental conditions can alter phytoplankton community composition, potentially favoring cyanobacteria and increasing the risk of harmful algal blooms. However, distinguishing underlying temporal trends from short-term environmental variability remains a challenge in understanding freshwater community dynamics. In this study, we investigated spatial and temporal changes in phytoplankton community composition across three sampling sites in the Pymatuning Reservoir, Pennsylvania, from May to July 2026. We examined changes in the relative abundance of three major phytoplankton divisions and further explored changes in community composition within cyanobacteria. We observed a gradual increase in cyanobacteria relative abundance throughout the sampling period, accompanied by a shift in dominance from *Nostoc* to *Planktolyngbya*. Using redundancy analysis (RDA), we identified associations between phytoplankton community composition and environmental conditions, with greater cyanobacteria relative abundance associated with higher water temperature and specific conductance. To distinguish temporal trends from short-term environmental variability, we modeled environmental conditions using linear, quadratic, and spline regressions. We are further developing a Bayesian Dirichlet-multinomial regression model to investigate the contributions of temporal trends and environmental variability to changes in phytoplankton community composition. This study provides insight into the environmental factors associated with phytoplankton community dynamics and establishes a foundation for understanding and monitoring cyanobacteria dynamics in freshwater ecosystems.
 
+## Temporal changes in phytoplankton community composition
+
+![Relative abundance of the three major phytoplankton divisions throughout the sampling period, with observed water surface conditions indicated above each sampling date.](1.png)
+
+## Spatial and temporal changes in cyanobacteria composition
+
+![Relative abundance of cyanobacteria genera across three sampling sites (S1, S2, and S3), illustrating changes in genus dominance throughout the sampling period.](2.png)
+
+## Environmental variables with phytoplankton community composition
+
+![Redundancy analysis (RDA) illustrating associations between phytoplankton community composition and environmental conditions, with point color representing cyanobacteria relative abundance and point shape indicating sampling site.](3.png)
+
+## Temporal trends in environmental conditions
+
+![Comparison of linear, quadratic, and spline regression models characterizing temporal trends in six environmental variables throughout the sampling period.](4.png)
+
+## Bayesian Dirichlet-multinomial regression
+
+We are developing a Bayesian Dirichlet-multinomial regression model to investigate the contributions of temporal trends and environmental variability to phytoplankton community composition.
+
+The observed phytoplankton counts are modeled using a Dirichlet-multinomial distribution:
+
+$$
+\mathbf{y}_{ij} \sim \operatorname{DirMult}(N_{ij}, \boldsymbol{\alpha}_{ij})
+$$
+
+where $i$ represents sampling date, $j$ represents sampling site, $N_{ij}$ is the total phytoplankton count, and $\boldsymbol{\alpha}_{ij}$ is the vector of division-specific concentration parameters.
+
+The concentration parameters incorporate linear and quadratic temporal terms alongside standardized environmental anomalies:
+
+$$
+\log(\alpha_{ijk}) =
+\beta_{0k} + \beta_{1k}T_{i1} + \beta_{2k}T_{i2}
++ \sum_{r=1}^{P}\gamma_{kr}X_{ir}
+$$
+
+where $k$ represents phytoplankton division, $\beta_{0k}$ is the division-specific intercept, $\beta_{1k}$ and $\beta_{2k}$ are the temporal coefficients, and $\gamma_{kr}$ represents the effect of environmental predictor $r$ on division $k$. The terms $T_{i1}$ and $T_{i2}$ represent the linear and quadratic orthogonal polynomial terms for sampling time, while $X_{ir}$ represents the standardized environmental anomaly for predictor $r$ among $P$ environmental predictors.
+
+This modeling framework aims to distinguish underlying temporal changes in phytoplankton community composition from those associated with short-term environmental fluctuations.
+
+<!--
+
+![Observed and predicted phytoplankton community composition throughout the sampling period using Bayesian Dirichlet-multinomial regression, illustrating temporal changes in the relative abundance of green algae, diatoms, and cyanobacteria.](5.png)
+
+-->
