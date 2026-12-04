@@ -40,6 +40,10 @@ Phytoplankton are fundamental components of freshwater ecosystems, contributing 
 
 ![Comparison of linear, quadratic, and spline regression models characterizing temporal trends in six environmental variables throughout the sampling period.](4.png)
 
+
+```{=html}
+<!--
+
 ## Bayesian Dirichlet-multinomial regression
 
 We are developing a Bayesian Dirichlet-multinomial regression model to investigate the contributions of temporal trends and environmental variability to phytoplankton community composition.
@@ -64,8 +68,7 @@ where $k$ represents phytoplankton division, $\beta_{0k}$ is the division-specif
 
 This modeling framework aims to distinguish underlying temporal changes in phytoplankton community composition from those associated with short-term environmental fluctuations.
 
-<!--
-
 ![Observed and predicted phytoplankton community composition throughout the sampling period using Bayesian Dirichlet-multinomial regression, illustrating temporal changes in the relative abundance of green algae, diatoms, and cyanobacteria.](5.png)
 
 -->
+```
