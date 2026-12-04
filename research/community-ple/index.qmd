@@ -1,14 +1,24 @@
 ---
-title: Pymatuning Phytoplankton Community Composition
-author: Grant Ward
-description: Analysis of phytoplankton community composition in the Pymatuning Reservoir
-date: 2026-11-30
+title: "Phytoplankton community momposition in the Pymatuning Reservoir, PA"
+author:
+  - __Grant Ward__
+  - __Xianrui Ha__
+  - __Andrew Burgess__
+  - __Yiluan Song__
+date: "2026-11-30"
+description: "Manuscript in preparation"
+categories:
+  - Changing phenology
+  - Aquatic systems
+  - Student-led
+  - Ecological forecasting
 keywords:
-  - Phytoplankton
-  - Freshwater ecology
-  - Cyanobacteria
-  - Community dynamics
+  - freshwater ecology
+  - cyanobacteria
+  - community dynamics
   - Bayesian modeling
+about:
+  template: solana
 format:
   html:
     toc: true
@@ -16,9 +26,9 @@ format:
 
 ## Highlights
 
-- **Phytoplankton community composition shifted from green algae dominance toward greater cyanobacteria abundance, with changes in the dominant cyanobacteria genera.**
+- **Phytoplankton community composition shifted from green algae dominance toward greater cyanobacteria abundance from May 26 to Jul 10, 2026, with changes in the dominant cyanobacteria genera.**
 - **Higher cyanobacteria relative abundance was associated with increased water temperature and specific conductance.**
-- **Environmental trend analysis and Bayesian modeling aim to distinguish temporal changes in phytoplankton community composition and their potential environmental drivers.**
+- **We use Bayesian modeling to characterize temporal changes in phytoplankton community composition and their potential environmental drivers.**
 
 ## Abstract
 
