@@ -1,6 +1,6 @@
 ---
 title: Pymatuning Phytoplankton Community Composition
-author: Grant Ward
+author: Grant Ward, Xianrui Ha, Andrew Burgess, Yiluan Song
 description: Analysis of phytoplankton community composition in the Pymatuning Reservoir
 date: 2026-11-30
 keywords:
