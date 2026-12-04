@@ -40,7 +40,6 @@ Phytoplankton are fundamental components of freshwater ecosystems, contributing 
 
 ![Comparison of linear, quadratic, and spline regression models characterizing temporal trends in six environmental variables throughout the sampling period.](4.png)
 
-
 ```{=html}
 <!--
 
