@@ -2,6 +2,7 @@
   {
     "listing": "/research.html",
     "items": [
+      "/research/community-ple/index.html",
       "/research/seasonFM/index.html",
       "/research/urbanpollen/index.html",
       "/research/b4warmed/index.html",
@@ -34,13 +35,11 @@
     ]
   },
   {
-    "listing": "/people.html",
+    "listing": "/news.html",
     "items": [
-      "/people/PI/Song/index.html",
-      "/people/postdoc/Ha/index.html",
-      "/people/technician/Burgess/index.html",
-      "/people/technician/Shepherd/index.html",
-      "/people/undergrad/Ward/index.html"
+      "/news/Ha_dept_seminar_2026/index.html",
+      "/news/PLE_symposium_2026/index.html",
+      "/news/retreat_2026/index.html"
     ]
   },
   {
@@ -57,11 +56,13 @@
     ]
   },
   {
-    "listing": "/news.html",
+    "listing": "/people.html",
     "items": [
-      "/news/Ha_dept_seminar_2026/index.html",
-      "/news/PLE_symposium_2026/index.html",
-      "/news/retreat_2026/index.html"
+      "/people/PI/Song/index.html",
+      "/people/postdoc/Ha/index.html",
+      "/people/technician/Burgess/index.html",
+      "/people/technician/Shepherd/index.html",
+      "/people/undergrad/Ward/index.html"
     ]
   }
 ]
