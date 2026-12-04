@@ -1,5 +1,5 @@
 ---
-title: "Phytoplankton community momposition in the Pymatuning Reservoir, PA"
+title: "Phytoplankton community composition in the Pymatuning Reservoir, PA"
 author:
   - __Grant Ward__
   - __Xianrui Ha__
